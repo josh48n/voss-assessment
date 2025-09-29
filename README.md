@@ -1,4 +1,4 @@
-# VOSS Assessment: FX Rates (ZAR)
+# VOSS Assessment: Currency Rates
 
 - `GET /api/convert?base=USD&target=ZAR` returns `{ base, target, rate }`
 - Valid currencies: ZAR, USD, EUR, GBP
@@ -10,7 +10,7 @@
 - pip, virtualenv
 - Docker
 
-## Local Setup (Linux/Mac/Windows)
+## Local Setup
 
 1) Create and activate a virtual environment
 
